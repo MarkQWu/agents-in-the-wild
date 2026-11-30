@@ -7,10 +7,22 @@
     "require_nl_artifacts": false,
     "include_private": false
   },
-  "last_refreshed": "2026-11-23",
+  "last_refreshed": "2026-11-30",
   "pinned": [],
   "excluded": [
     "MarkQWu/agents-in-the-wild"
   ],
-  "repos": []
+  "repos": [
+    {
+      "description": "Get your documents ready for gen AI",
+      "full_name": "MarkQWu/docling",
+      "language": null,
+      "private": false,
+      "pushed_at": "2026-11-23T13:50:57Z",
+      "stars": 0,
+      "url": "https://github.com/MarkQWu/docling",
+      "priority": "high",
+      "has_nl_artifacts": true
+    }
+  ]
 }
