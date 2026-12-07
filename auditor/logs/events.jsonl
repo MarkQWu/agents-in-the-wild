@@ -2174,3 +2174,4 @@
 {"timestamp":"2026-11-16T14:53:30Z","workflow":"discover","event":"search_complete","run_id":"43890312631","run_number":29,"data":{"candidates":96,"new":35,"worthy":1,"oversized":18}}
 {"timestamp":"2026-11-23T17:29:25Z","workflow":"discover","event":"search_complete","run_id":"45227961614","run_number":30,"data":{"candidates":97,"new":36,"worthy":2,"oversized":27}}
 {"timestamp":"2026-11-30T18:27:40Z","workflow":"discover","event":"search_complete","run_id":"46484280965","run_number":31,"data":{"candidates":97,"new":37,"worthy":0,"oversized":54}}
+{"timestamp":"2026-12-07T18:33:33Z","workflow":"discover","event":"search_complete","run_id":"47891752551","run_number":32,"data":{"candidates":97,"new":39,"worthy":3,"oversized":54}}
